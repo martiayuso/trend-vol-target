@@ -1,0 +1,7 @@
+# Futures used to hold the stock exposure. Fill in the current price before running `signal`.
+# Price is in index points; multiplier is USD per point. Check every value with your broker.
+
+[instrument]
+symbol = "MES"          # Micro E-mini S&P 500 futures
+multiplier = 5.0        # USD per index point
+price = 0.0             # <- current futures price
