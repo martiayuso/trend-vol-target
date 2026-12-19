@@ -1,0 +1,13 @@
+# downloaded market data (re-downloaded on demand)
+data/
+# your own account files
+positions.toml
+instruments.local.toml
+.env
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
